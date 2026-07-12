@@ -1,10 +1,6 @@
 ## Hi there 👋
 
-![My GitHub Stats](https://vercel.app)
-
-![My Top Languages](https://vercel.app)
-
-![My Streak Stats](https://herokuapp.com)
+I secure cloud infrastructure at scale. As a Senior Cloud Security Engineer at Celonis, I build and operate the security tooling platform that protects a multi-cloud environment spanning AWS, Azure, and GCP.
 
 <!--
 **BassamJaber/BassamJaber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
