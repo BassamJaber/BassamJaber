@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+![My GitHub Stats](https://vercel.app)
+
+![My Top Languages](https://vercel.app)
+
+![My Streak Stats](https://herokuapp.com)
+
 <!--
 **BassamJaber/BassamJaber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
